@@ -1,0 +1,2 @@
+1. Links I followed for Getting started with the Git : [Kick start](https://readwrite.com/2013/09/30/understanding-github-a-journey-for-beginners-part-1/)
+2. Link to manage Git branches:  [Git_Branch](https://github.com/Kunena/Kunena-Forum/wiki/Create-a-new-branch-with-git-and-manage-branches)
