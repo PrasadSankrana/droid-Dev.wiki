@@ -8,6 +8,9 @@
      ex: git config --global user.name "admin" <br>
       <span><p> </p></span>git config --global user.email "your_email@youremail.com"
 * Create your project folder<br>
-        -> mkdir ~/MyProject  
-        -> cd ~/MyProject
-*  
+        -> mkdir ~/Project_Name  
+        -> cd ~/Project_Name
+*  To tell current repository is git repository, open Git Bash in Project_Name and execute <br>
+   -> git init
+* Then add the Project_Name directory into Git using,<br>
+   -> git add -f Project_Name 
