@@ -22,3 +22,10 @@
    -> git remote add origin https://github.com/git_userName/git_repositoryName
 * To commit your changes first time use, <br>
    -> git push --set-upstream origin master
+* To create and move to new branch use, <br>
+   -> git checkout -b branch_Name
+* Push the newly created branch to git remote
+   -> git push origin sub_branch
+* To view branch list use, <br>
+   -> git branch
+
