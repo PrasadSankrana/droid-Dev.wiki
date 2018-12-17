@@ -18,4 +18,7 @@
    -> git status
 * Commit your code to local git by using,<br>
    -> git commit -m "commit_message"
-* 
+* Now add git hub remote location to store your local copy usin, <br>
+   -> git remote add origin https://github.com/git_userName/git_repositoryName
+* To commit your changes first time use, <br>
+   -> git push --set-upstream origin master
