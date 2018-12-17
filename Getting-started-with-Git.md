@@ -14,3 +14,8 @@
    -> git init
 * Then add the Project_Name directory into Git using,<br>
    -> git add -f Project_Name 
+* you can check latest changes or status of the files using,<br>
+   -> git status
+* Commit your code to local git by using,<br>
+   -> git commit -m "commit_message"
+* 
