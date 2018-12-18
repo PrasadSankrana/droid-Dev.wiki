@@ -1,6 +1,6 @@
 * Make sure java is installed and able to run javac -version command
 * Download and install Android Studio, to download click [here](https://developer.android.com/studio/)
-* Download and install git bash, to download click
+* Download and install git bash, to download click [here](https://git-scm.com/downloads)
 * Create a new folder to your project and open git command by right click on the folder
 * To execute git commands here use,<br>
   -> git init
